@@ -42,3 +42,5 @@ next is installing the termux binary for X11
 open Termux and run the following command 
 
 ```
+pkg install x11-repo && pkg install termux-x11-nightly
+```

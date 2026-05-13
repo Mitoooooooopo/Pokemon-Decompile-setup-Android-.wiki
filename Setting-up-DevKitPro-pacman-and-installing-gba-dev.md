@@ -147,5 +147,34 @@ devkitARM
 libgba
 tools
 etc.
-It succeed 
+It succeed  next you need to set the environment variables 
+
+# Set environment variables 
+
+Run: 
+```
+echo 'export DEVKITPRO=/opt/devkitpro' >> ~/.profile
+echo 'export DEVKITARM=$DEVKITPRO/devkitARM' >> ~/.profile
+source ~/.profile
+```
+This will set the variables gba-dev  now should be successfully installed 
+
+Check by running 
+
+```
+arm-none-eabi-gcc --version
+```
+If this command produces a valid output your good but if it errors then 
+
+
+Run:
+
+```
+echo 'export PATH=$PATH:$DEVKITARM/bin' >> ~/.profile
+source ~/.profile
+```
+
+And try again if it still errors there is a problem with your installation 
+
+
 

@@ -105,4 +105,47 @@ Finally run
 ```
 pacman -S gba-dev
 ```
+It will ask you to select packages to install press enter to install them all 
+
+Wait for the installation to finish 
+
+If the installation errors 
+
+With 
+
+```
+cannot open package file
+```
+Then
+# Manually extract downloaded packages 
+Check They exists by running 
+
+```
+ls /tmp/*.pkg.tar.*
+```
+
+If they exists create DevKitPro directory 
+
+```
+sudo mkdir -p /opt/devkitpro
+```
+
+Then run 
+```
+for f in /tmp/*.pkg.tar.*; do
+    sudo tar -xvf "$f" -C /
+done
+
+```
+this should extract and copy all installed files to the created directory check by running 
+
+```
+ls /opt/devkitpro
+```
+If you see:
+devkitARM
+libgba
+tools
+etc.
+It succeed 
 

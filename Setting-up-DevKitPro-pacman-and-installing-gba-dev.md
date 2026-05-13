@@ -1,4 +1,4 @@
-# s inside proot environment 
+This will be the trickiest part of the whole guide if anything goes wrong feel free to contact me on discord or create a issue on this repo
 
 
 # intalize pacman key 
@@ -177,4 +177,4 @@ source ~/.profile
 And try again if it still errors there is a problem with your installation 
 
 
-
+But if it successfully works your ready for next page

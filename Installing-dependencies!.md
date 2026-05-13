@@ -25,6 +25,31 @@ apk add git
 ```
 apk add libpng-dev
 ```
+# zstd
+```
+apk add zstd
+```
+# wget
+```
+apk add wget
+```
+# xz
+```
+apk add xz
+```
+# tar
+```
+apk add tar
+```
+# fakeroot
+```
+apk add fakeroot
+```
+# libarchive-tools
+```
+apk add libarchive-tools 
+```
+
 
 # pacman 
 ```

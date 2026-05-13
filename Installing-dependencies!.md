@@ -21,3 +21,13 @@ apk add make
 ```
 apk add git
 ```
+# libpng-dev
+```
+apk add libpng-dev
+```
+
+```
+apk add pacman
+```
+
+If All packages installs successfully next would be setting pacman and installing DevKitPro pacman you can proceed to next page 

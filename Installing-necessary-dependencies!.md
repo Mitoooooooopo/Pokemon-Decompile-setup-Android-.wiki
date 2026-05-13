@@ -4,15 +4,20 @@
 
 You have to install a few packages
 
+# GCC
 ```
-gcc
+apk add gcc
 ```
+# g++
+
 ```
-g++
+apk add g++
 ```
+# Make
 ```
-make
+apk add make
 ```
+# git
 ```
-git
+apk add git
 ```

@@ -1,3 +1,6 @@
+## Termux 
+termux is the place where we do everything it's mandatory 
+
 # Installing Termux
 
 Do Not Install termux from playstore as it contains a outdated version 
@@ -22,10 +25,36 @@ termux-setup-storage
 this command will make the app to ask storage permissions. allow it 
 this is required to transfer the pokemon rom you compile later, into your device internal storage 
 
-## Installing X11 
+## proot-distro
+It create a virtual linux environment. We need it to install and run decompile project and porymap efficiently 
+
+# Installing and setting up proot
+In Termux run the following command 
+
+```
+pkg install proot-distro 
+```
+after installation run 
+```
+proot-distro install alpine
+```
+this installs alpine linux once installed you should be able to login in to your proot environment by running 
+
+```
+proot-distro login alpine 
+```
+
+Once inside alpine run
+```
+apk update && apk upgrade 
+```
+Now proot is successfully installed if you also want to install porymap makesure to install X11
+
+## X11 
 This is a display service for termux 
 this is required to run porymap as without this porymap wouldn't be able to connect to a valid display 
 You can skip this if you don't want to use porymap at all. (eg. If you don't want to edit maps and work with the code directly,)
+
 
 # Installing the X11 app
 Go to 

@@ -29,10 +29,33 @@ To locally trust the key
 ```
 wget https://pkg.devkitpro.org/devkitpro-keyring.pkg.tar.zst
 ```
-Decompress 
+# Decompress 
 
 ```
 unzstd devkitpro-keyring.pkg.tar.zst
+```
+
+# Extract 
+
+```
+tar -xvf devkitpro-keyring.pkg.tar
+```
+
+# Create pacman key string directory manually 
+
+```
+mkdir -p /usr/share/pacman/keyrings
+```
+# Copy string files 
+```
+cp -r usr/share/pacman/keyrings/* /usr/share/pacman/keyrings/
+```
+
+# populate keys
+
+```
+pacman-key --populate
+pacman-key --populate devkitpro
 ```
 
 

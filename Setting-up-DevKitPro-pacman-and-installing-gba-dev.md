@@ -58,4 +58,48 @@ pacman-key --populate
 pacman-key --populate devkitpro
 ```
 
+## Configure pacman
+
+Run :
+
+```
+nano /etc/pacman.conf
+```
+this opens the pacman.conf file 
+
+In 
+[options] field 
+add This 3 line 
+
+```
+SigLevel = Never
+Architecture = auto
+CacheDir = /var/cache/pacman/pkg
+```
+that at bottom of the file add 
+
+```
+[dkp-libs]
+Server = https://pkg.devkitpro.org/packages
+
+[dkp-linux-musl]
+Server = https://pkg.devkitpro.org/packages/linux-musl/$arch/
+```
+Save and exit the file 
+
+# Create cache directory and sync repo
+Run:
+```
+mkdir -p /var/cache/pacman/pkg
+chmod -R 777 /var/cache/pacman
+```
+Then 
+
+```
+pacman -Syu
+```
+This should fully sync the repo
+
+
+
 

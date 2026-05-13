@@ -26,6 +26,7 @@ apk add git
 apk add libpng-dev
 ```
 
+# pacman 
 ```
 apk add pacman
 ```

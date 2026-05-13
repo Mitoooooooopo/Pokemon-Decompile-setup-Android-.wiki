@@ -96,10 +96,13 @@ chmod -R 777 /var/cache/pacman
 Then 
 
 ```
-pacman -Syu
+pacman -Syy
 ```
 This should fully sync the repo
 
-
-
+# Install GBA-Dev
+Finally run 
+```
+pacman -S gba-dev
+```
 

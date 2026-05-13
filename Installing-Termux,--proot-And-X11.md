@@ -21,3 +21,24 @@ termux-setup-storage
 
 this command will make the app to ask storage permissions. allow it 
 this is required to transfer the pokemon rom you compile later, into your device internal storage 
+
+## Installing X11 
+This is a display service for termux 
+this is required to run porymap as without this porymap wouldn't be able to connect to a valid display 
+You can skip this if you don't want to use porymap at all. (eg. If you don't want to edit maps and work with the code directly,)
+
+# Installing the X11 app
+Go to 
+
+https://github.com/termux/termux-x11
+
+and get the apk suited for your architecture and then install it 
+
+open the app once to grand permissions and exit 
+next is installing the termux binary for X11 
+
+# Installing X11 Termux binary 
+
+open Termux and run the following command 
+
+```

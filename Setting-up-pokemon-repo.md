@@ -54,7 +54,34 @@ make
 The first build will take a long time to complete. Future builds will usually be much faster.
 Once the build succeeds, you should see a file named
 pokefirered.gba in the directory 
+That means you successfully set up pokemon decompile project on Android 
+your ready to create your pokemon Rom hacks 
 
-That means your ready to create your pokemon Rom hacks 
 
+# Normal startup workflow
+
+After completing setup, this is the normal workflow for opening your project again:
+
+open Termux app 
+
+Login in to alpine with 
+
+```
+proot-distro login alpine 
+```
+
+Open project directory 
+
+```
+cd pokefirered 
+```
+
+Then do your changes 
+
+Run 
+
+```
+make
+```
+To build the rom with your changes 
 

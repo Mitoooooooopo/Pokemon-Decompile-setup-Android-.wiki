@@ -2,22 +2,23 @@ Now we can finally install porymap on android
 
 Make Sure to follow this instructions only if you successfully managed to setup the decompile project 
 
-open Termux 
+# Open Termux and log into alpine 
 
-Login in to alpine 
+Open Termux and log into alpine 
 
 ```
 proot-distro login alpine 
 ```
 
 # Install qt packages and runtime libraries 
-
+Inside Alpine, install the required Qt packages:
 ```
 apk add qt6-qtdeclertive 
 ```
 ```
 apk add qt6-chart 
 ```
+These packages are required for running Porymap.
 
 # Get porymap binary 
 
@@ -32,8 +33,9 @@ porymap-alpine-aarch64-musl
 ```
 file 
 
-Tranfer it into your alpine 
-By running 
+# Tranfer it into your alpine 
+
+Inside Alpine, run:
 
 ```
 cp -r /storage/emulated/0/Download/porymap-alpine-aarch64-musl . 
@@ -52,26 +54,27 @@ chmod +x porymap-alpine-aarch64-musl
 This will make the binary file a real executable now we have to set the X11 server before launching porymap 
 
 # Setting the X11 Display server 
-Exit the proot environment by running 
+First, exit Alpine:
 ```
 exit
 ```
 
-Now run 
+Now start the X11 server:
 
 ```
 termux-x11 :0 &
 export DISPLAY=:0
 ```
 
-If it gives a 5 digit number the service started 
+If a 5-digit number appears, the X11 service started successfully.
 
-Now re login to proot distro with 
+# Starting Porymap 
+Re login to alpine with shared temporary storage 
 
 ```
 proot-distro login alpine --shared-tmp
 ```
-the '--shared-tmp' flag is needed everytime when you use porymap 
+the '--shared-tmp' flag is required every time you want to use Porymap.
 
 inside alpine run 
 

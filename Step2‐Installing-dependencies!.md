@@ -4,6 +4,11 @@
 
 You have to install a few packages
 
+# sudo
+```
+apk add sudo
+```
+
 # GCC
 ```
 apk add gcc

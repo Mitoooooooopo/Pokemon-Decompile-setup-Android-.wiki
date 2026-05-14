@@ -93,3 +93,63 @@ Then run
 If it succeds press the back button of your phone makesure Termux runs in background 
 
 Open the Termux:X11 App you downloaded earlier you should now see porymap running 
+
+
+## Starting Porymap Again Later 
+
+After completing the setup once, you do not need to reinstall anything again.
+Whenever you want to use Porymap later, follow these steps.
+
+# Open Termux:
+Start the X11 server 
+```
+termux-x11 :0 &
+export DISPLAY=:0
+```
+
+# login into alpine 
+
+```
+proot-distro login alpine --shared-tmp
+```
+
+# Configure Display Variables
+Run:
+```
+export DISPLAY=:0
+export QT_SCALE_FACTOR=0.8
+export QT_AUTO_SCREEN_SCALE_FACTOR=1
+```
+
+
+# Run Porymap 
+```
+./porymap-alpine-aarch64-musl
+```
+
+## Closing porymap properly 
+Close porymap properly clicking on build in exit button of porymap UI 
+
+Then return to Termux 
+Inside alpine run 
+```
+exit
+````
+
+This exits the Alpine environment
+
+Next would be stopping X11 service 
+
+Run 
+```
+pkill termux-x11
+```
+This stops The X11 server then cleanly exit termux by running 
+
+```
+exit
+```
+
+
+
+
